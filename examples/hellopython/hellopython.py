@@ -1,6 +1,7 @@
 
 #print some sort of funny text
-print("Thu Thu is funny!")
+motivationalMsg = "Thu Thu is funny!"
+print(motivationalMsg)
 
 
 # read the from terminal and echo back
