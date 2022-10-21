@@ -7,7 +7,7 @@ height = 165
 print(number)
 print(height)
 
-# read text from the console
+# read text from the user
 line = input("Enter your fullname: ")
 print("Name : " + line)
 
