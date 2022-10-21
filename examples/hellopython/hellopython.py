@@ -1,6 +1,6 @@
 
 #print some sort of funny text
-motivationalMsg = "Thu Thu is funny!"
+motivationalMsg = "Thu Thu is very funny!"
 print(motivationalMsg)
 
 
