@@ -2,6 +2,6 @@
 name = "Thin Thu Thu Thaw"
 print(name)
 
-#print the text
+#print the text!
 text = "My second Python program rules!"
 print(text)
