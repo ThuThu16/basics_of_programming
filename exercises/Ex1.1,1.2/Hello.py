@@ -1,7 +1,7 @@
 # import a datetime module to access current date and time
 import datetime
 
-#print my name
+#print my name!
 name = "Thin Thu Thu Thaw"
 print(name)
 
