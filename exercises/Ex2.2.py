@@ -1,7 +1,6 @@
 # read a number from user
 number = int(input("Enter a number: "))
 
-
 # read a number from user
 number2 = int(input("Enter another number: "))
 
