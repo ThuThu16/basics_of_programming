@@ -6,7 +6,7 @@ number2 = int(input("Enter another number: "))
 
 # sum of the two numbers
 sum = number + number2
-print("Sum:"+ " " +str(sum))
+print("Sum: " + " " +str(sum))
 
 # subtraction of the two numbers
 subtraction = number - number2
