@@ -8,7 +8,7 @@ class Cat:
         meow.color = color
 
    def __str__(meow):
-      return "name: " + meow.name + "," + " color: " + meow.color
+      return "name: " + meow.name + "," + " scolor: " + meow.color
 name = ""
 color = ""
 
