@@ -7,7 +7,12 @@
 cardlist = ["Clubs", "Diamonds", "Hearts", "Spades"]
 print(cardlist)
 
+
 for i in range(1,14):
-    for card in cardlist:
-      print(card +" - " + str(i))
+    for card in cardlist:  
+       cards = card + " - " +str(i)
+       print(cards)
+    
+
+
 
