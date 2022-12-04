@@ -1,3 +1,16 @@
+# 3.4.
+# Make a program that asks the user for five numbers. Calculate sum of entered numbers, but include only the numbers that are greater than zero.
+# Print the amount to the console. Try your program with the following values: 1,2,3,4,5 and -2,0,2,4,6.
+# Example output:
+
+# Input number: -2
+# Input number: 0
+# Input number: 2
+# Input number: 4
+# Input number: 6
+# Sum is 12
+
+
 # ask for the number
 number1 = int(input("Input number: "))
 

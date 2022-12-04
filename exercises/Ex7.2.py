@@ -1,3 +1,19 @@
+# 7.2.
+# Declare a class Cat. Implement two properties, name and color, and a function meow. Declare two Cat objects with following information:
+
+# name: Kit, color: black  
+# name: Kat, color: white
+
+
+# When Cat meows, it sais Meoooooow! (print that to the console in meow function).
+# Print Cat objects info to the console and make them meow:
+# Example output:
+
+# Kit, Color: black
+# Kat, Color: white
+# Kit says: Meoooooow!
+# Kat says: Meoooooow!
+
 class Cat:
     name = ""
     color = ""

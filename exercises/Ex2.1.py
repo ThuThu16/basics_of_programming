@@ -1,11 +1,5 @@
-import numbers
-
-
-number = 3
-height = 165
-
-print(number)
-print(height)
+#2.1.
+#Create a program that declares a variable that stores persons height in full centimeters. Print the value of the variable into the console.
 
 # read text from the user
 line = input("Enter your fullname: ")

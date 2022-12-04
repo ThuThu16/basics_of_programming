@@ -1,3 +1,9 @@
+# 2.3.
+# Declare a variable which is used to store bank account balance in euro (start balance of 2000 €).
+#  Print current balance into the console. Ask from user how many euro will be added to the balance. 
+#  Then ask how many cents are added to the balance.
+#  Print the balance after user requested changes are made.
+
 number = 5
 account_balance = 2000 
 

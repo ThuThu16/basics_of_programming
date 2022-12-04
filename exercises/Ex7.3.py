@@ -1,3 +1,15 @@
+# 7.3.
+# You have three cars in your garage. Declare a class Car. 
+# Car has three properties; brand, model and price. 
+# Create at least three different car objects. 
+# Set the properties like this:
+
+# brand="Skoda" model="Octavia" price=3000
+# brand="Audi" model="A4" price=4000
+# brand="Volvo" model="V70" price=5000
+
+# Print information of all cars into the console. In addition, calculate the combined price of all cars and print that into the console.
+
 class Car:
     number = ""
     brand = ""
@@ -28,6 +40,11 @@ print(car1)
 print(car2)
 print(car3)
 print("Total price of the cars is " + str(total))
+
+# Next, create at least five random car objects from these brands: 'Audi', 'BMW', 'Ford', 'Opel', 'Skoda', 'Volvo' ja 'VW'. 
+# Cars model property can be left empty if you wish. 
+# Generate a random price for each car in range 1000-10000. 
+# Add created cars into a list-collection.
 
 Cars = []
 i = 0

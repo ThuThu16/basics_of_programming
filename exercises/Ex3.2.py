@@ -1,3 +1,13 @@
+# 3.2.
+# Make a program that asks the user for 3 integers and prints the largest of them.
+# Example output:
+
+# Input integer: 2
+# Input another integer: 3
+# One more: 1
+# Max value: 3
+
+
 # ask for the first integer
 integer = int(input("Input integer: "))
 

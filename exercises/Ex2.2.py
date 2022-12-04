@@ -1,3 +1,11 @@
+# 2.2.
+# Create a program that asks two integer numbers from the user and prints result of their their:
+# Sum
+# Subtraction
+# Multipication
+# Division
+
+
 # read a number from user
 number = int(input("Enter a number: "))
 

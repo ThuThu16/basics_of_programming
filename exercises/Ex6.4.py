@@ -1,3 +1,7 @@
+# 6.4.
+# Five judges are used in the ski jumping.
+# Write a program that asks for rating points for one jump and prints the sum of the style points with the minimum and maximum style points deducted from the sum.
+
 points = []
 
 judge1 = int(input("Give points from judge 1: "))

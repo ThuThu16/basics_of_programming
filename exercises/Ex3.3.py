@@ -1,7 +1,10 @@
+# 3.3.
+# Make a program that gives the student a grade according to the table below.
+# Ask for a points on the console and print the grade.
+
+
 # ask for the points
 points = int(input("Insert your points: "))
-
-
 
 # conditional to return grade 0
 if points == 0 or points == 1:
