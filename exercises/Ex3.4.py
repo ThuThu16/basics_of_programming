@@ -37,7 +37,7 @@ sum5 = number1 + number2 + number3 + number4
 # the codes below works well if number1 and 2 are less than 0, if number1,2 and 3 are less than 0 etc....
 # but it doesn't work if number1 and 3 are less than 0 or if number3 and number4 are less than 0 etc.... (random pairs) 
 # But if I write all the possible pair of numbers, my code will be very long. Have to find a better solution later on!!!!!
-# Still these work well just like in the example output so I will submit this exercise....everything is fine if only one negative number is entered.
+# Still these work well just like in the example output and everything is fine if only one negative number is entered.
 sum1_2 = number3 + number4 + number5
 sum1_2_3 = number4 + number5
 
