@@ -31,39 +31,41 @@ for shuffle_card in decks:
 class Car:
     number = ""
     brand = ""
-    model = ""
-    price = 0
 
 class Car:
-    def __init__(self, number = "", brand = "", model = "",price = 0):
+    def __init__(self, number = "", brand = ""):
         self.number = number
         self.brand = brand
-        self.model = model
-        self.price = price
+       
 
     def __str__(self):
-      return self.number +" "+ self.brand + " " + self.model + " " + str(self.price)
+      return self.number +" "+ self.brand 
 number = ""
 brand = ""
-model = ""
-price = 0
 
 Cars = []
 i = 0
-import random
-car4 = Car("car1", "Audi")
-car5 = Car("car2", "BMW")
-car6 = Car("car3", "Ford")
-car7 = Car("car4", "Opel")
-car8 = Car("car5", "Skoda","-",str(random.randint(1000,10000)))
+car1 = Car("ABC-123", "Audi")
+car2 = Car("CDE-678", "BMW")
+car3 = Car("HGS-234", "Ford")
+car4 = Car("KBS-728", "Opel")
+car5 = Car("JKS-259", "Skoda")
+car6 = Car("IHD-594", "Audi")
+car7 = Car("KOS-953", "BMW")
+car8 = Car("LHS-402", "Ford")
+car9 = Car("KSH-356", "Opel")
+car10 = Car("NBI-483", "Skoda")
 
-
-carlist = [car4, car5, car6, car7, car8]
+carlist = [car1, car2, car3, car4, car5, car6, car7, car8, car9, car10]
 print(carlist)
 
-
-for car in carlist:
+sorted_by_reg_number = sorted(carlist, key=lambda car: car.number)
+for car in sorted_by_reg_number:
     print(car)
+
+sorted_by_model = sorted(carlist, key=lambda car: car.brand)
+for car in sorted_by_model:
+    print (car)
 
 
 
